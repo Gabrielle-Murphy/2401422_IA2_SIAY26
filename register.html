@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Register - Native Elements Co.</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo"><img src="storelogo.jpg" alt="logo"><div class="site-title">Native Elements Co.</div></div>
+      <nav class="nav">
+        <a href="index.html">Products</a>
+        <a href="login.html">Login</a>
+        <a href="aboutstore.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="form">
+      <h2>Register</h2>
+      <form id="registerForm">
+        <label for="Name">Full name</label>
+	<input id="Name" class="input" type="text" required>
+	<label for="Email">Email</label>
+	<input id="Email" class="input" type="email" required>
+	<label for="Username">Username</label>
+	<input id="Username" class="input" type="text" required>
+	<label for="Password">Password</label>
+	<input id="Password" class="input" type="password" required>
+        <div class="flex">
+          <button class="btn" type="submit">Register</button>
+          <a class="btn secondary" href="login.html">Back to Login</a>
+        </div>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

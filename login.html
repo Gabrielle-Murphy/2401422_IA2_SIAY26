@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Login - Native Elements Co.</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo"><img src="storelogo.jpg" alt="logo"><div class="site-title">Native Elements Co.</div></div>
+      <nav class="nav">
+        <a href="index.html">Products</a>
+        <a href="register.html">Register</a>
+        <a href="aboutstore.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="form">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <label for="loginUser">Username</label>
+	<input id="loginUser" class="input" type="text" required>
+	<label for="loginPass">Password</label>
+	<input id="loginPass" class="input" type="password" required>
+        <div class="flex">
+          <button class="btn" type="submit">Login</button>
+          <a class="btn secondary" href="register.html">Create Account</a>
+        </div>
+      </form>
+     </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

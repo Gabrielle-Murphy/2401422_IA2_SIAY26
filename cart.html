@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Cart — Native Elements Co.</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <img src="storelogo.jpg" alt="logo">
+        <div class="site-title">Native Elements Co.</div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Products</a>
+        <a href="checkout.html">Checkout</a>
+        <a href="aboutstore.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Your Cart</h2>
+    <div class="form-card" role="region" aria-labelledby="cart-heading">
+      <table class="table" aria-describedby="cart-products">
+        <thead>
+          <tr><th>Product</th><th>Price</th><th>Qty</th><th>Line Total</th><th>Action</th></tr>
+        </thead>
+        <tbody id="cartTableBody"></tbody>
+      </table>
+
+      <div id="cartTotals" style="margin-top:14px"></div>
+    </div>
+  </main>
+
+  <footer class="footer">© Native Elements Co.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Checkout — Native Elements Co.</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <img src="storelogo.jpg" alt="logo">
+        <div class="site-title">Native Elements Co.</div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Products</a>
+        <a href="cart.html">Cart</a>
+        <a href="aboutstore.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Checkout</h2>
+
+    <div style="display:grid; grid-template-columns: 1fr 360px; gap:18px;">
+      <section>
+        <div class="form-card">
+          <h3>Shipping details</h3>
+          <form id="checkoutForm" novalidate>
+            <label for="shipName">Full name</label>
+            <input id="shipName" class="input" type="text" required>
+
+            <label for="shipAddress">Address</label>
+            <textarea id="shipAddress" class="input" rows="3" required></textarea>
+
+            <label for="shipCity">City</label>
+            <input id="shipCity" class="input" type="text" required>
+
+            <label for="amountPaid">Amount being paid (J$)</label>
+            <input id="amountPaid" class="input" type="number" min="0" step="0.01" required>
+
+            <div class="flex" style="justify-content:flex-start; margin-top:8px;">
+              <button class="btn" type="submit">Confirm order</button>
+              <button type="button" class="btn secondary" onclick="window.location.href='cart.html'">Cancel</button>
+              <button type="button" class="btn ghost" onclick="clearCart()">Clear Cart</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <aside>
+        <div class="form-card">
+          <h3>Order summary</h3>
+          <table class="table" id="checkoutSummary" aria-describedby="order-summary">
+            <thead>
+              <tr><th>Product</th><th>Price</th><th>Qty</th><th>Total</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+          <div id="checkoutTotals" style="margin-top:12px"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
